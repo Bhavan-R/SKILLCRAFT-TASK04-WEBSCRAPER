@@ -125,6 +125,3 @@ This project demonstrates web scraping using Python with practical implementatio
 ## 💯 13. Author
 
 **Bhavan R**
-
-```
-
